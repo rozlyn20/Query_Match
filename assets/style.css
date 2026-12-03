@@ -1,0 +1,14 @@
+.qm-hero { padding: 1.4rem 1.6rem; border-radius: 14px; margin-bottom: 1rem;
+  background: linear-gradient(120deg, #1f4e79 0%, #2e7d9a 100%); color: #fff; }
+.qm-hero h1 { margin: 0 0 .3rem 0; font-size: 2.1rem; color: #fff; }
+.qm-hero p { margin: 0; font-size: 1.05rem; opacity: .95; }
+.qm-sample { padding: .5rem .8rem; border-radius: 8px; background: #fff4d6; color: #6b4e00;
+  border: 1px solid #f0d58a; font-size: .9rem; margin-bottom: .8rem; }
+.qm-pipeline { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: .6rem 0 1rem 0; }
+.qm-stage { padding: .55rem .8rem; border-radius: 10px; background: #e8f1f8; color: #14364f;
+  border: 1px solid #b7d3e6; font-weight: 600; font-size: .9rem; }
+.qm-arrow { color: #5b7f99; font-size: 1.2rem; }
+@media (prefers-color-scheme: dark) {
+  .qm-stage { background: #1d3446; color: #d6e8f5; border-color: #35607e; }
+  .qm-sample { background: #3a3114; color: #f3dd9b; border-color: #6b5a1d; }
+}

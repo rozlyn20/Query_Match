@@ -1,0 +1,51 @@
+question_id,question_title,question_body,answer,source_url,is_duplicate,group_id
+S001,Why is my React component rendering twice?,In development my component logs twice on every mount.,"In development, React.StrictMode intentionally renders components (and runs effects) twice to surface impure rendering and missing cleanup. This does not happen in production builds. Other causes of extra renders are state updates inside effects without proper dependencies and creating new object or function props on every render; React.memo, useMemo and useCallback can help where it matters.",,0,react_render
+S002,Why does React render my component multiple times?,,,,1,react_render
+S003,What causes unnecessary re-renders in React?,,,,1,react_render
+S004,How do I create a virtual environment in Python?,,"Run `python -m venv .venv` in the project folder, then activate it: `.venv\Scripts\activate` on Windows or `source .venv/bin/activate` on macOS/Linux. Install packages with pip while it is active and record them with `pip freeze > requirements.txt`.",,0,venv
+S005,What is the command to make a Python venv?,,,,1,venv
+S006,How to set up an isolated Python environment for a project?,,,,1,venv
+S007,How do I reverse a string in Python?,,"Use slicing: `s[::-1]`. Alternatively `''.join(reversed(s))`. Strings are immutable, so both return a new string.",,0,reverse_string
+S008,What is the easiest way to flip a string backwards in Python?,,Slice it with a negative step: `s[::-1]`.,,1,reverse_string
+S009,Python reverse the characters of a text,,,,1,reverse_string
+S010,How do I undo my last git commit?,,"`git reset --soft HEAD~1` undoes the commit but keeps changes staged; `git reset --mixed HEAD~1` (default) keeps them unstaged; `git reset --hard HEAD~1` discards them. If the commit was already pushed, prefer `git revert HEAD`, which adds a new commit instead of rewriting history.",,0,git_undo_commit
+S011,How can I revert the most recent commit in Git?,,,,1,git_undo_commit
+S012,Remove the last commit but keep my changes in git,,,,1,git_undo_commit
+S013,What is the difference between a list and a tuple in Python?,,"Lists are mutable; tuples are immutable. Tuples are slightly smaller and faster, can be dictionary keys when all items are hashable, and signal fixed-structure data such as coordinates. Use lists for collections that change.",,0,list_tuple
+S014,Python lists vs tuples: when should I use which?,,,,1,list_tuple
+S015,Are tuples immutable in Python and how do they differ from lists?,,,,1,list_tuple
+S016,How do I center a div horizontally and vertically with CSS?,,Make the parent a flex container: `display:flex; justify-content:center; align-items:center;` and give it a height such as `min-height:100vh`. `display:grid; place-items:center;` on the parent also works.,,0,css_center
+S017,What is the best way to center an element in the middle of the page using CSS?,,,,1,css_center
+S018,CSS centre a box both vertically and horizontally,,,,1,css_center
+S019,How do I merge two dictionaries in Python?,,"In Python 3.9+ use `a | b`. In earlier 3.x versions use `{**a, **b}`. To modify a dictionary in place use `a.update(b)`. When keys overlap, the value from the right-hand dictionary wins.",,0,merge_dicts
+S020,Combine two dicts into one in Python,,,,1,merge_dicts
+S021,How can I update a dictionary with the values of another dictionary?,,Call `a.update(b)`; existing keys are overwritten by the values from `b`.,,1,merge_dicts
+S022,What is the difference between INNER JOIN and LEFT JOIN in SQL?,,INNER JOIN returns only rows with matching values in both tables. LEFT JOIN returns all rows of the left table plus matching rows of the right table; where there is no match the right-side columns are NULL. Use LEFT JOIN when you must keep unmatched left rows.,,0,sql_joins
+S023,SQL inner join vs left join explained,,,,1,sql_joins
+S024,When should I use a LEFT JOIN instead of an INNER JOIN?,,,,1,sql_joins
+S025,What is the difference between `is` and `==` in Python?,,"`==` compares values for equality, while `is` checks whether two names refer to the very same object. Use `is` for singletons such as `None` (`x is None`) and `==` for comparing values.",,0,is_vs_eq
+S026,Python == versus the is operator,,,,1,is_vs_eq
+S027,When should I use 'is' instead of equals in Python?,,,,1,is_vs_eq
+S028,How do I fix a CORS error in my web application?,,"CORS is enforced by the browser: the server must send an `Access-Control-Allow-Origin` header that permits your page's origin. Fix it on the server (e.g. a CORS middleware allowing your front-end origin, methods and headers) or proxy the API through your own domain during development. Disabling browser security is not a real fix.",,0,cors
+S029,"Browser says request blocked by CORS policy, no Access-Control-Allow-Origin header",,,,1,cors
+S030,Why am I getting cross-origin request blocked when calling my API?,,,,1,cors
+S031,Why does pandas read_csv raise UnicodeDecodeError?,,"The file is probably not UTF-8. Pass the right encoding, e.g. `pd.read_csv(path, encoding='latin-1')` or `'cp1252'` for files exported from Windows tools. If unsure, detect it with `charset-normalizer` or `chardet`.",,0,pandas_encoding
+S032,pandas read_csv: utf-8 codec can't decode byte,,,,1,pandas_encoding
+S033,How do I read a CSV file with a different text encoding in pandas?,,,,1,pandas_encoding
+S034,What is overfitting in machine learning and how can I prevent it?,,"Overfitting means the model memorises noise in the training data and generalises poorly. Remedies: more data, a simpler model, regularisation (L1/L2, dropout), early stopping, cross-validation to detect it, and data augmentation.",,0,overfitting
+S035,How do I stop my model from overfitting the training data?,,,,1,overfitting
+S036,"My model has high training accuracy but low test accuracy, what should I do?",,,,1,overfitting
+S037,How do I stop and remove all Docker containers?,,`docker stop $(docker ps -q)` stops running containers and `docker rm $(docker ps -aq)` removes all containers. `docker container prune` removes only stopped ones. In PowerShell use `docker ps -q | ForEach-Object { docker stop $_ }`.,,0,docker_cleanup
+S038,Delete every docker container command,,,,1,docker_cleanup
+S039,What is the command to clean up stopped Docker containers?,,,,1,docker_cleanup
+S040,How do I sort a dictionary by value in Python?,,"Use `dict(sorted(d.items(), key=lambda kv: kv[1]))`. Dictionaries keep insertion order in Python 3.7+. Add `reverse=True` for descending order.",,0,sort_dict
+S041,Order a Python dict by its values,,,,1,sort_dict
+S042,Python sort dict items by value descending,,,,1,sort_dict
+S043,What is the time complexity of binary search?,,"O(log n), and the data must be sorted.",,0,
+S044,How do I read a file line by line in Python?,,Use `with open(path) as f:` and iterate `for line in f:`; the file is read lazily.,,0,
+S045,What does the async keyword do in JavaScript?,,It marks a function as asynchronous: it always returns a Promise and may use `await` inside.,,0,
+S046,How do I add a column to a pandas DataFrame?,,"Assign to a new column name, e.g. `df['new'] = values`, or use `df.assign(new=values)`.",,0,
+S047,How do I reverse a list in Python?,,"Use `lst.reverse()` to reverse in place, or `lst[::-1]` / `list(reversed(lst))` for a new list.",,0,
+S048,How do I undo git add?,,Unstage a file with `git restore --staged <file>` (or `git reset <file>`).,,0,
+S049,What is a REST API?,,,,0,
+S050,Why is my Python script slow when looping over a large DataFrame?,,,,0,

@@ -1,0 +1,19 @@
+﻿.venv/
+venv/
+__pycache__/
+.env
+*.pyc
+.ipynb_checkpoints/
+
+data/reddit/*.sqlite
+data/reddit/index/
+data/cache/
+
+
+# Generated model artifacts
+*.npy
+*.npz
+*.joblib
+
+# Jupyter
+.ipynb_checkpoints/
